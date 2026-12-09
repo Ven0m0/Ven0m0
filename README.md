@@ -69,11 +69,11 @@
 <sup>Freshest 5 repos I touched ✨</sup>
 
 <!--LAST_REPOS:START-->
+- [android](https://github.com/Ven0m0/android) — No description yet <sub>2026-12-09</sub>
+- [claude-config](https://github.com/Ven0m0/claude-config) — No description yet <sub>2026-12-09</sub>
+- [Revanced-auto](https://github.com/Ven0m0/Revanced-auto) — No description yet <sub>2026-12-09</sub>
+- [winiso](https://github.com/Ven0m0/winiso) — No description yet <sub>2026-12-09</sub>
 - [Win](https://github.com/Ven0m0/Win) — Windows stuff <sub>2026-12-08</sub>
-- [mcpe](https://github.com/Ven0m0/mcpe) — Minecraft bedrock behavior packs/texture packs <sub>2026-12-08</sub>
-- [scoop-bucket](https://github.com/Ven0m0/scoop-bucket) — No description yet <sub>2026-12-08</sub>
-- [Revanced-auto](https://github.com/Ven0m0/Revanced-auto) — No description yet <sub>2026-12-08</sub>
-- [Ven0m0-Adblock](https://github.com/Ven0m0/Ven0m0-Adblock) — uBlock adlists and userscripts with automated maintenance <sub>2026-12-08</sub>
 <!--LAST_REPOS:END-->
 
 ---
