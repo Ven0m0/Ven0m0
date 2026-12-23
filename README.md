@@ -69,11 +69,11 @@
 <sup>Freshest 5 repos I touched ✨</sup>
 
 <!--LAST_REPOS:START-->
+- [winiso](https://github.com/Ven0m0/winiso) — No description yet <sub>2026-12-23</sub>
+- [scoop-bucket](https://github.com/Ven0m0/scoop-bucket) — No description yet <sub>2026-12-23</sub>
+- [moderation-scanner](https://github.com/Ven0m0/moderation-scanner) — Multi-source account intelligence: Reddit toxicity analysis + Sherlock username search across multiple platforms. Optimized for performance <sub>2026-12-23</sub>
+- [claude-config](https://github.com/Ven0m0/claude-config) — No description yet <sub>2026-12-22</sub>
 - [Win](https://github.com/Ven0m0/Win) — Windows stuff <sub>2026-12-22</sub>
-- [mcpe](https://github.com/Ven0m0/mcpe) — Minecraft bedrock behavior packs/texture packs <sub>2026-12-22</sub>
-- [scoop-bucket](https://github.com/Ven0m0/scoop-bucket) — No description yet <sub>2026-12-22</sub>
-- [winiso](https://github.com/Ven0m0/winiso) — No description yet <sub>2026-12-22</sub>
-- [Revanced-auto](https://github.com/Ven0m0/Revanced-auto) — No description yet <sub>2026-12-21</sub>
 <!--LAST_REPOS:END-->
 
 ---
