@@ -69,11 +69,11 @@
 <sup>Freshest 5 repos I touched ✨</sup>
 
 <!--LAST_REPOS:START-->
-- [scoop-bucket](https://github.com/Ven0m0/scoop-bucket) — No description yet <sub>2026-12-24</sub>
-- [Win](https://github.com/Ven0m0/Win) — Windows stuff <sub>2026-12-24</sub>
-- [Revanced-auto](https://github.com/Ven0m0/Revanced-auto) — No description yet <sub>2026-12-24</sub>
-- [claude-config](https://github.com/Ven0m0/claude-config) — No description yet <sub>2026-12-24</sub>
-- [winiso](https://github.com/Ven0m0/winiso) — No description yet <sub>2026-12-23</sub>
+- [winiso](https://github.com/Ven0m0/winiso) — No description yet <sub>2026-12-25</sub>
+- [scoop-bucket](https://github.com/Ven0m0/scoop-bucket) — No description yet <sub>2026-12-25</sub>
+- [Ven0m0-Adblock](https://github.com/Ven0m0/Ven0m0-Adblock) — uBlock adlists and userscripts with automated maintenance <sub>2026-12-25</sub>
+- [Win](https://github.com/Ven0m0/Win) — Windows stuff <sub>2026-12-25</sub>
+- [claude-config](https://github.com/Ven0m0/claude-config) — No description yet <sub>2026-12-25</sub>
 <!--LAST_REPOS:END-->
 
 ---
